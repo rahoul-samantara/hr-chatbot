@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HR Assist — An intelligent HR chatbot with real-time sentiment analysis, empathetic dialogue, and constructive employee support.">
+    <title>HR Assist — Employee Support Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <main id="landing-page">
+        <div class="hero-bg"></div>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <div class="brand-icon">
+                    <img src="bot-icon.png" alt="HR Assist" width="28" height="28" style="border-radius: 6px; object-fit: cover;">
+                </div>
+                <span>HR Assist</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#privacy">Privacy</a>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">🤖 AI-Powered HR Support</div>
+                <h1>Your Trusted <span class="gradient-text">HR Companion</span></h1>
+                <p class="hero-subtitle">Get instant, confidential support for workplace queries. Our intelligent chatbot understands your emotions and provides personalized guidance — anytime, anywhere.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="24">24</span><span class="stat-suffix">/7</span>
+                        <span class="stat-label">Always Available</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="100">100</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Confidential</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="50">50</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">HR Topics Covered</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="chat-preview">
+                    <div class="preview-header">
+                        <div class="preview-dot green"></div>
+                        <span>HR Assist is online</span>
+                    </div>
+                    <div class="preview-messages">
+                        <div class="preview-msg bot">
+                            <div class="preview-avatar">🤖</div>
+                            <div class="preview-bubble">Hi there! How can I help you today?</div>
+                        </div>
+                        <div class="preview-msg user">
+                            <div class="preview-bubble">I'm feeling stressed about my workload...</div>
+                        </div>
+                        <div class="preview-msg bot">
+                            <div class="preview-avatar">🤖</div>
+                            <div class="preview-bubble">
+                                I understand that can be overwhelming. Let me share some resources that might help...
+                                <div class="preview-sentiment negative">
+                                    <span class="sentiment-dot"></span> Stress detected — offering support
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <h2 class="section-title">Powerful <span class="gradient-text">Features</span></h2>
+            <p class="section-subtitle">Everything you need for comprehensive employee support</p>
+            <div class="features-grid">
+                <div class="feature-card" data-delay="0">
+                    <div class="feature-icon">💬</div>
+                    <h3>Empathetic Conversations</h3>
+                    <p>Context-aware dialogue that understands nuance and responds with genuine empathy to employee concerns.</p>
+                </div>
+                <div class="feature-card" data-delay="100">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Real-Time Sentiment Analysis</h3>
+                    <p>Advanced NLP algorithms detect emotional tone in real-time, adapting responses to match employee needs.</p>
+                </div>
+                <div class="feature-card" data-delay="200">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Smart Suggestions</h3>
+                    <p>When stress or negativity is detected, the bot proactively offers resources, coping strategies, and support channels.</p>
+                </div>
+                <div class="feature-card" data-delay="300">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Privacy First</h3>
+                    <p>All conversations are encrypted and processed locally. No data is stored or shared — complete confidentiality guaranteed.</p>
+                </div>
+                <div class="feature-card" data-delay="400">
+                    <div class="feature-icon">📱</div>
+                    <h3>Works Everywhere</h3>
+                    <p>Fully responsive design that runs seamlessly on desktop, tablet, and mobile devices.</p>
+                </div>
+                <div class="feature-card" data-delay="500">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Instant Responses</h3>
+                    <p>Zero wait times with intelligent response generation that handles complex HR queries instantly.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="how-section">
+            <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+            <p class="section-subtitle">Three simple steps to get the support you deserve</p>
+            <div class="steps-container">
+                <div class="step" data-step="1">
+                    <div class="step-number">01</div>
+                    <h3>Click the Chat Icon</h3>
+                    <p>Find the floating chat icon at the bottom-right corner and click to open the assistant.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step" data-step="2">
+                    <div class="step-number">02</div>
+                    <h3>Share Your Concern</h3>
+                    <p>Type your question or concern. The AI analyzes sentiment in real-time and responds empathetically.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step" data-step="3">
+                    <div class="step-number">03</div>
+                    <h3>Get Personalized Support</h3>
+                    <p>Receive tailored recommendations, resources, and actionable advice based on your specific needs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="privacy" class="privacy-section">
+            <div class="privacy-card">
+                <div class="privacy-icon">🛡️</div>
+                <h2>Your Privacy, <span class="gradient-text">Our Priority</span></h2>
+                <p>HR Assist is built with privacy at its core. All conversations are processed locally in your browser — nothing is sent to external servers. No chat logs are stored, no data is shared. Your confidentiality is absolute.</p>
+                <div class="privacy-badges">
+                    <div class="badge">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        Local Processing
+                    </div>
+                    <div class="badge">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        Zero Data Storage
+                    </div>
+                    <div class="badge">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        Full Transparency
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 HR Assist. Built with ❤️ for employee wellbeing.</p>
+        </footer>
+    </main>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-widget" class="chatbot-widget">
+        <!-- Floating Button -->
+        <button id="chatbot-toggle" class="chatbot-toggle" aria-label="Open HR Assist Chat">
+            <div class="toggle-icon open-icon">
+                <img src="bot-icon.png" alt="HR Assist Bot" width="40" height="40" style="border-radius: 50%; object-fit: cover;">
+            </div>
+            <div class="toggle-icon close-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </div>
+            <div class="toggle-pulse"></div>
+        </button>
+
+        <!-- Chat Window -->
+        <div id="chat-window" class="chat-window" role="dialog" aria-label="HR Assist Chat Window">
+            <!-- Chat Header -->
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">
+                        <img src="bot-icon.png" alt="HR Assist Bot" width="28" height="28" style="border-radius: 6px; object-fit: cover;">
+                    </div>
+                    <div class="chat-header-text">
+                        <span class="chat-title">HR Assist</span>
+                        <span class="chat-status">
+                            <span class="status-dot"></span>
+                            Online — Ready to help
+                        </span>
+                    </div>
+                </div>
+                <div class="chat-header-actions">
+                    <button id="chat-clear" class="header-btn" aria-label="Clear conversation" title="Clear conversation">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                        </svg>
+                    </button>
+                    <button id="chat-minimize" class="header-btn" aria-label="Minimize chat" title="Minimize chat">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sentiment Indicator Bar -->
+            <div id="sentiment-bar" class="sentiment-bar" aria-live="polite">
+                <div class="sentiment-label">
+                    <span id="sentiment-emoji">😊</span>
+                    <span id="sentiment-text">Conversation mood: Neutral</span>
+                </div>
+                <div class="sentiment-meter">
+                    <div id="sentiment-fill" class="sentiment-fill neutral"></div>
+                </div>
+            </div>
+
+            <!-- Chat Messages Area -->
+            <div id="chat-messages" class="chat-messages" role="log" aria-live="polite">
+                <!-- Messages are dynamically injected here -->
+            </div>
+
+            <!-- Quick Actions -->
+            <div id="quick-actions" class="quick-actions">
+                <button class="quick-btn" data-query="I have a question about leave policy">📋 Leave Policy</button>
+                <button class="quick-btn" data-query="I need information about benefits">💼 Benefits</button>
+                <button class="quick-btn" data-query="I'm feeling overwhelmed at work">😔 Feeling Stressed</button>
+                <button class="quick-btn" data-query="I want to report an issue">⚠️ Report Issue</button>
+            </div>
+
+            <!-- Chat Input Area -->
+            <div class="chat-input-container">
+                <div class="chat-input-wrapper">
+                    <textarea id="chat-input" class="chat-input" placeholder="Type your message..." rows="1" aria-label="Type your message" maxlength="1000"></textarea>
+                    <button id="chat-send" class="chat-send" aria-label="Send message" disabled>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"/>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="chat-disclaimer">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    Conversations are private and not stored
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="sentiment.js"></script>
+    <script src="chatbot.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
